@@ -63,3 +63,8 @@ DOMAIN-SUFFIX,tokenflux.dev
 DOMAIN-SUFFIX,tokenflux.com
 DOMAIN-SUFFIX,workshop.codes
 DOMAIN-SUFFIX,antigravity.google
+# Python Package Index
+DOMAIN,pypi.org
+DOMAIN,files.pythonhosted.org
+# NPM Registry
+DOMAIN,registry.npmjs.org
