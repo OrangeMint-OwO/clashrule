@@ -1,11 +1,13 @@
-#DNS
+# DNS
 IP-CIDR,1.1.1.1/32
 IP-CIDR,8.8.8.8/32
 IP-CIDR,8.8.4.4/32
-# AI
-DOMAIN,firefly.adobe.com
+
+# Adobe Services
 DOMAIN-SUFFIX,adobe.io
 DOMAIN-SUFFIX,adobeccstatic.com
+
+# Apple Services
 DOMAIN-KEYWORD,apple-relay
 DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
 DOMAIN-SUFFIX,guzzoni.apple.com
@@ -14,73 +16,77 @@ DOMAIN-SUFFIX,apple-relay.fastly-edge.com
 DOMAIN-SUFFIX,cp4.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
-DOMAIN,api.together.xyz
-DOMAIN,api.together.ai
-DOMAIN-SUFFIX,ai.azure.com
-DOMAIN,openaicom.imgix.net
-DOMAIN-SUFFIX,antigravity.google
-DOMAIN-SUFFIX,lmarena.ai
-DOMAIN,firefly.adobe.com
-# Developer
-DOMAIN,registry.yarnpkg.com
-DOMAIN,uv.astral.sh
-DOMAIN,api.nuget.org
-DOMAIN,sentry.io
-DOMAIN,www.sentry.io
-# UnBan
-DOMAIN,push.qq.com
-DOMAIN,mpush.qq.com
-DOMAIN,www.baidustatic.com
-# Finance outside the built-in Binance rule
+
+# Finance
 DOMAIN-SUFFIX,coinbase.com
 DOMAIN-SUFFIX,tradingview.com
-# Developer and container registries
+
+# Docker and Container Registries
 DOMAIN-SUFFIX,docker.com
 DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,ghcr.io
 DOMAIN-SUFFIX,quay.io
-# Steam community proxy
+
+# Python and PyPI
+DOMAIN-SUFFIX,python.org
+DOMAIN,pypi.org
+DOMAIN,files.pythonhosted.org
+
+# NPM Registry
+DOMAIN,registry.npmjs.org
+
+# Steam Community
 DOMAIN-SUFFIX,steamcommunity.com
 DOMAIN-SUFFIX,steam-chat.com
 DOMAIN-SUFFIX,steamusercontent.com
+DOMAIN-SUFFIX,gamestats.steaminventoryhelper.com
+
+# Minecraft
+DOMAIN-SUFFIX,minecraft.net
+DOMAIN-SUFFIX,replaymod.com
+DOMAIN-SUFFIX,capttatsu.com
+
+# Gaming
+DOMAIN-SUFFIX,greenmangaming.com
+DOMAIN-SUFFIX,workshop.codes
+
 # Notion
 DOMAIN-SUFFIX,notion.com
 DOMAIN-SUFFIX,notion.so
 DOMAIN-SUFFIX,notion.site
 DOMAIN-SUFFIX,notionusercontent.com
 DOMAIN-SUFFIX,notion-static.com
-#Other
-DOMAIN-SUFFIX,minecraft.net
-DOMAIN-SUFFIX,duolingo.com
-DOMAIN-SUFFIX,lmarena.ai
-DOMAIN-SUFFIX,imgix.net
-DOMAIN-SUFFIX,replaymod.com
-DOMAIN-SUFFIX,capttatsu.com
+
+# Software and Development
 DOMAIN-SUFFIX,clashmeta.org
-DOMAIN-SUFFIX,python.org
 DOMAIN-SUFFIX,dbeaver.io
-DOMAIN-SUFFIX,mythicalanimalcreation.com
-DOMAIN-SUFFIX,dns.is
-DOMAIN-SUFFIX,nexitallysafe.com
-DOMAIN-SUFFIX,greenmangaming.com
-DOMAIN-SUFFIX,realtek.com
-DOMAIN-SUFFIX,nvidia.com
-DOMAIN-SUFFIX,wd-gold.com
-DOMAIN-SUFFIX,z-library.wwwnav.com
-DOMAIN-SUFFIX,musicbed.com
-DOMAIN-SUFFIX,gamestats.steaminventoryhelper.com
-DOMAIN-SUFFIX,superhivemarket.com
-DOMAIN-SUFFIX,bit.ly
 DOMAIN-SUFFIX,kde.org
+DOMAIN-SUFFIX,obsproject.com
+
+# Creative and Design
 DOMAIN-SUFFIX,affinity.serif.com
 DOMAIN-SUFFIX,store.serif.com
-DOMAIN-SUFFIX,obsproject.com
+DOMAIN-SUFFIX,musicbed.com
+DOMAIN-SUFFIX,superhivemarket.com
+DOMAIN-SUFFIX,imgix.net
+
+# Hardware and Drivers
+DOMAIN-SUFFIX,nvidia.com
+DOMAIN-SUFFIX,realtek.com
+DOMAIN-SUFFIX,wd-gold.com
+
+# Education
+DOMAIN-SUFFIX,duolingo.com
+
+# Network Services
+DOMAIN-SUFFIX,dns.is
+DOMAIN-SUFFIX,nexitallysafe.com
+DOMAIN-SUFFIX,bit.ly
+
+# TokenFlux
 DOMAIN-SUFFIX,tokenflux.dev
 DOMAIN-SUFFIX,tokenflux.com
-DOMAIN-SUFFIX,workshop.codes
-DOMAIN-SUFFIX,antigravity.google
-# Python Package Index
-DOMAIN,pypi.org
-DOMAIN,files.pythonhosted.org
-# NPM Registry
-DOMAIN,registry.npmjs.org
+
+# Other
+DOMAIN-SUFFIX,mythicalanimalcreation.com
+DOMAIN-SUFFIX,z-library.wwwnav.com
