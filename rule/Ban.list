@@ -1,0 +1,37 @@
+# Personal DIRECT exceptions. Loaded before both ad lists.
+
+# OrangeMint and all its subdomains
+DOMAIN-SUFFIX,orange-mint.com
+
+# Router hostnames and home LAN names not in LocalAreaNetwork
+DOMAIN,asusrouter.com
+DOMAIN-SUFFIX,home.arpa
+DOMAIN-SUFFIX,home
+
+# Steam download direct
+DOMAIN-SUFFIX,steamserver.net
+DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
+DOMAIN,client-download.steampowered.com
+DOMAIN,media.steampowered.com
+
+# Time sync
+DOMAIN-SUFFIX,pool.ntp.org
+
+# BOCHK
+DOMAIN-SUFFIX,bochk.com
+
+# 1Password 直连
+DOMAIN-SUFFIX,1password.com
+DOMAIN-SUFFIX,1passwordservices.com
+DOMAIN-SUFFIX,1passwordusercontent.com
+DOMAIN-SUFFIX,1password.ca
+DOMAIN-SUFFIX,1password.eu
+DOMAIN-SUFFIX,agilebits.com
+
+# ToDesk 直连
+DOMAIN-KEYWORD,todesk
+
+# QQ push and Baidu resources
+DOMAIN,push.qq.com
+DOMAIN,mpush.qq.com
+DOMAIN,www.baidustatic.com
