@@ -1,4 +1,0 @@
-# Shared script hosts used by OrangeMint. Follow the selected catch-all.
-# Exact hosts only. Do not expand to all jsdelivr.net or live2d.com domains.
-DOMAIN,cdn.jsdelivr.net
-DOMAIN,cubism.live2d.com
