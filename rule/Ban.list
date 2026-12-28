@@ -9,8 +9,13 @@ DOMAIN-SUFFIX,dns.alidns.com
 DOMAIN-SUFFIX,doh.360.cn
 DOMAIN-SUFFIX,doh.pub
 
-# Router hostnames
+# OrangeMint and all its subdomains
+DOMAIN-SUFFIX,orange-mint.com
+
+# Router hostnames and home LAN names not in LocalAreaNetwork
 DOMAIN,asusrouter.com
+DOMAIN-SUFFIX,home.arpa
+DOMAIN-SUFFIX,home
 
 # Steam download direct
 DOMAIN-SUFFIX,steamserver.net
