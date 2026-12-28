@@ -1,3 +1,5 @@
+# Personal proxy routes not already covered by ProxyGFWlist.
+
 # DNS
 IP-CIDR,1.1.1.1/32
 IP-CIDR,8.8.8.8/32
@@ -12,20 +14,9 @@ DOMAIN-KEYWORD,apple-relay
 DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
 DOMAIN-SUFFIX,guzzoni.apple.com
 DOMAIN-SUFFIX,smoot.apple.com
-DOMAIN-SUFFIX,apple-relay.fastly-edge.com
-DOMAIN-SUFFIX,cp4.cloudflare.com
-DOMAIN-SUFFIX,apple-relay.apple.com
-DOMAIN-SUFFIX,apple-relay.cloudflare.com
-
-# Finance
-DOMAIN-SUFFIX,coinbase.com
-DOMAIN-SUFFIX,tradingview.com
 
 # Docker and Container Registries
-DOMAIN-SUFFIX,docker.com
-DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,ghcr.io
-DOMAIN-SUFFIX,quay.io
 
 # Python and PyPI
 DOMAIN-SUFFIX,python.org
@@ -36,8 +27,6 @@ DOMAIN,files.pythonhosted.org
 DOMAIN,registry.npmjs.org
 
 # Steam Community
-DOMAIN-SUFFIX,steamcommunity.com
-DOMAIN-SUFFIX,steam-chat.com
 DOMAIN-SUFFIX,steamusercontent.com
 DOMAIN-SUFFIX,gamestats.steaminventoryhelper.com
 
@@ -52,7 +41,6 @@ DOMAIN-SUFFIX,workshop.codes
 
 # Notion
 DOMAIN-SUFFIX,notion.com
-DOMAIN-SUFFIX,notion.so
 DOMAIN-SUFFIX,notion.site
 DOMAIN-SUFFIX,notionusercontent.com
 DOMAIN-SUFFIX,notion-static.com
@@ -81,7 +69,6 @@ DOMAIN-SUFFIX,duolingo.com
 # Network Services
 DOMAIN-SUFFIX,dns.is
 DOMAIN-SUFFIX,nexitallysafe.com
-DOMAIN-SUFFIX,bit.ly
 
 # TokenFlux
 DOMAIN-SUFFIX,tokenflux.dev

@@ -1,0 +1,5 @@
+# App filtering exceptions not covered by category-ads-all. REJECT by default.
+DOMAIN,adsmind.tc.qq.com
+DOMAIN,rigel.baidustatic.com
+DOMAIN,ubmcmm.baidustatic.com
+DOMAIN-SUFFIX,flurry.com

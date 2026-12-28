@@ -1,4 +1,6 @@
-#DNS
+# Direct exceptions before ad blocking. Ban means DIRECT in this profile.
+
+# DNS
 IP-CIDR,119.29.29.29/32
 IP-CIDR,114.114.114.114/32
 IP-CIDR,223.5.5.5/32
@@ -6,27 +8,23 @@ IP-CIDR,1.12.12.12/32
 DOMAIN-SUFFIX,dns.alidns.com
 DOMAIN-SUFFIX,doh.360.cn
 DOMAIN-SUFFIX,doh.pub
+
 # Router hostnames
-DOMAIN,router.asus.com
 DOMAIN,asusrouter.com
-DOMAIN,miwifi.com
-DOMAIN-SUFFIX,miwifi.com
+
 # Steam download direct
-DOMAIN-SUFFIX,steamcontent.com
 DOMAIN-SUFFIX,steamserver.net
 DOMAIN-SUFFIX,steamcdn-a.akamaihd.net
 DOMAIN,client-download.steampowered.com
 DOMAIN,media.steampowered.com
-DOMAIN-SUFFIX,steamchina.com
+
 # Time sync
 DOMAIN-SUFFIX,ntp.org.cn
 DOMAIN-SUFFIX,pool.ntp.org
-#Bilibili Fix
-DOMAIN-SUFFIX,huahuo.bilibili.com
-DOMAIN-SUFFIX,cm.bilibili.com
-DOMAIN-SUFFIX,hdslb.com
-#BOCHK
+
+# BOCHK
 DOMAIN-SUFFIX,bochk.com
+
 # 1Password 直连
 DOMAIN-SUFFIX,1password.com
 DOMAIN-SUFFIX,1passwordservices.com
@@ -34,9 +32,15 @@ DOMAIN-SUFFIX,1passwordusercontent.com
 DOMAIN-SUFFIX,1password.ca
 DOMAIN-SUFFIX,1password.eu
 DOMAIN-SUFFIX,agilebits.com
+
 # ToDesk 直连
-DOMAIN-SUFFIX,todesk.com
-DOMAIN-SUFFIX,todesk.com.cn
 DOMAIN-KEYWORD,todesk
+
 # Canva CN 直连
 DOMAIN-KEYWORD,canva.cn
+
+# QQ push, QQ Space and Baidu resources
+DOMAIN,push.qq.com
+DOMAIN,mpush.qq.com
+DOMAIN,www.baidustatic.com
+DOMAIN,qzonestyle.gtimg.cn

@@ -1,0 +1,10 @@
+# Developer endpoints before ad blocking. Preserve the Sentry website.
+
+# Yarn, uv, NuGet
+DOMAIN,registry.yarnpkg.com
+DOMAIN,uv.astral.sh
+DOMAIN,api.nuget.org
+
+# Sentry web endpoints only
+DOMAIN,sentry.io
+DOMAIN,www.sentry.io
