@@ -1,6 +1,0 @@
-# AI endpoints missing from category-ai-!cn. Keep before Plus and Microsoft.
-DOMAIN,api.together.xyz
-DOMAIN,api.together.ai
-DOMAIN-SUFFIX,ai.azure.com
-DOMAIN-SUFFIX,lmarena.ai
-DOMAIN,firefly.adobe.com
